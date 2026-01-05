@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hey, I’m Abhay 
 
-<!--
-**abhayraghuwanshi/abhayraghuwanshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a backend-leaning full-stack engineer who enjoys building **systems, developer tools, and AI-assisted products**.
 
-Here are some ideas to get you started:
+Most of my projects start as something I personally need — and then I try to make them useful for others.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Things I’ve built / am building
+
+- **k8singress** — experiments around Kubernetes ingress, routing, and real-world traffic handling  
+- **Cooldesk** — a smart new-tab browser extension with workspaces, notes, AI suggestions, and voice actions  
+- **Hinge Genie** — an AI assistant for generating more natural, context-aware conversation replies  
+- **InfraPlan** — an AI tool that helps plan cloud architecture, costs, and scaling before you build  
+- **3D Portfolio** — an interactive system-simulator style portfolio (projects as nodes, workflows, quests)
+
+---
+
+### Stack & interests
+
+Java, Spring Boot, React, Kubernetes, Postgres, CI/CD, cloud infra, AI workflows.  
+I like clean architecture, long-lived systems, and tools that reduce mental overhead.
+
+---
+
+Always building, learning, and breaking things.
