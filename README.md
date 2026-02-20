@@ -13,8 +13,7 @@ Most of my projects start as something I personally need — and then I try to m
 - **Hinge Genie** — an AI assistant for generating more natural, context-aware conversation replies  
 - **InfraPlan** — an AI tool that helps plan cloud architecture, costs, and scaling before you build  
 - **3D Portfolio** — an interactive system-simulator style portfolio (projects as nodes, workflows, quests)
-
----
+- **Youtube streaming overlay** — Youtube streaming overlay with ai companion local ai.
 
 ### Stack & interests
 
